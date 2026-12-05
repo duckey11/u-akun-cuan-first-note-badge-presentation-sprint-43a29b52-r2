@@ -312,7 +312,7 @@ def draw():
 
     # curved text on the ring: FIRST NOTE (top), DAY 1 (bottom)
     draw_arc_text(cx, cy, 238, "FIRST NOTE", 6, NAVY, -140, -40, inward=False)
-    draw_arc_text(cx, cy, 238, "DAY 1", 6, NAVY, 120, 60, inward=True)
+    draw_arc_text(cx, cy, 238, "DAY 1", 6, NAVY, 110, 70, inward=True)
 
     # ---- big eighth note in the middle of the seal
     # head (tilted ellipse), stem up on the right, flag curving right-down
